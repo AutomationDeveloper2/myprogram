@@ -3,7 +3,6 @@ import { Locator,Page } from "@playwright/test";
 class Login{
     //decalring the properties 
     page:Page
-
     txtUsername:Locator
     txtPassword:Locator
     BtnSubmit:Locator
