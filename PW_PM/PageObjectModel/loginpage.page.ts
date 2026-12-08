@@ -12,12 +12,12 @@ class Login{
         this.txtPassword=page.getByLabel("Password",{exact:true})
         this.BtnSubmit=page.getByRole('button',{name:"Submit",exact:true})
     }
-    // async loginMethod(url,username,password){
-    //     await this.page.goto(url)
-    //     await this.txtUsername.fill(username)
-    //     await this.txtPassword.fill(password)
-    //     await this.BtnSubmit.click()
-    // }
+    async loginMethod(url,username,password){
+        await this.page.goto(url)
+        await this.txtUsername.fill(username)
+        await this.txtPassword.fill(password)
+        await this.BtnSubmit.click()
+    }
     
 }
 export default Login
